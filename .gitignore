@@ -1,0 +1,7 @@
+.groq_key
+.openai_key
+.gemini_key
+*.key
+.env
+__pycache__/
+*.pyc
